@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"path": "../../../counter app"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "counter app",
+		"liveServer.settings.port": 5501
+	}
+}
